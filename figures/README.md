@@ -1,6 +1,6 @@
 # Manuscript figures
 
-Nine figure PNGs extracted from the supplied compiled manuscript PDF at the embedded resolution. The notebook plotting cells also regenerate the plots.
+This folder contains the nine figures included in the manuscript, extracted from the compiled PDF. The corresponding plotting code is included in the Python notebooks.
 
 - two_body_validation.png
 - timestep_convergence.png
