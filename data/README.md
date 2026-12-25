@@ -9,7 +9,7 @@
 - close_encounters.csv: minimum separations and time of closest approach for each pair of bodies.
 - parameters.json: constants, masses, positions, velocities, timesteps, duration and NumPy version.
 
-The companion NBody_Raw_Trajectories.zip contains the following files for the same directory:
+The raw simulation data are also stored in the integrator_results/ directory:
 
 - simulation_data.npz: 100-second trajectories, velocities and times for the main two-body and three-body experiments, analytical positions, and position errors.
 - original_scheme_200s.npz, original_scheme_100s.npz, original_scheme_50s.npz: time, positions and conservation errors for the original scheme at each timestep.
