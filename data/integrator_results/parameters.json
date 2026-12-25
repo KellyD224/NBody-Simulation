@@ -1,0 +1,79 @@
+{
+    "G": 6.674e-11,
+    "AU_m": 149600000000.0,
+    "masses_kg": [
+        1.99e+30,
+        1.99e+30,
+        5.97e+24
+    ],
+    "initial_positions_m": [
+        [
+            -74800000000.0,
+            0.0
+        ],
+        [
+            74800000000.0,
+            0.0
+        ],
+        [
+            0.0,
+            149600000000.0
+        ]
+    ],
+    "initial_velocities_m_s": [
+        [
+            0.0,
+            -21110.0
+        ],
+        [
+            0.0,
+            21110.0
+        ],
+        [
+            20000.0,
+            0.0
+        ]
+    ],
+    "time_step_s": 100.0,
+    "duration_s": 31536000.0,
+    "gravitational_softening_m": 0,
+    "validation_masses_kg": [
+        1.99e+30,
+        5.97e+24
+    ],
+    "validation_positions_m": [
+        [
+            -448798.6536040392,
+            0.0
+        ],
+        [
+            149599551201.3464,
+            0.0
+        ]
+    ],
+    "validation_velocities_m_s": [
+        [
+            0.0,
+            -0.08938701731296333
+        ],
+        [
+            0.0,
+            29795.672437654444
+        ]
+    ],
+    "validation_duration_s": 31536000.0,
+    "validation_omega_rad_s": 1.9916953091358125e-07,
+    "validation_time_steps_s": [
+        1600,
+        800,
+        400,
+        200,
+        100
+    ],
+    "robustness_time_steps_s": [
+        200,
+        100,
+        50
+    ],
+    "numpy_version": "2.4.6"
+}
